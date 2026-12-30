@@ -1,16 +1,27 @@
-## Hi there 👋
+# 💫 About Me:
+CareerForge – AI-Powered Career Guidance and Preparation Platform<br>Next.js 14, JavaScript, Firebase, OpenRouter, Tailwind CSS<br>• Built an AI-powered job preparation platform featuring a LinkedIn profile analyzer that evaluates profile completeness,<br>keyword match, and section-level alignment against job descriptions.<br>• Implemented an interactive interview preparation chatbot powered by OpenRouter (GPT-4o mini) generating dynamic<br>study roadmaps and tailored practice questions.<br>• Designed a RESTful API layer with Next.js API Routes for resume processing and chat endpoints, backed by Firebase<br>Firestore.<br><br>Computer Science undergraduate with strong foundations in Data Structures & Algorithms, Python, OOP, SQL, and DBMS.<br>Experienced in building web applications using HTML5, CSS, JavaScript, React, Firebase, and modern deployment platforms.<br>Passionate about problem-solving and software development, with growing interest in AI/Generative AI, and a focus on<br>building practical projects.<br><br>TECHNICAL SKILLS<br>Languages: Python, Java, JavaScript, SQL<br>Web & Backend: HTML5, CSS3, React.js, Tailwind CSS, Node.js, Express.js, REST APIs<br>AI/ML: NumPy, Pandas, Generative AI, Retrieval-Augmented Generation (RAG), Prompt Engineering<br>AI Tools & APIs: OpenAI API, OpenRouter<br>Databases: PostgreSQL, Firebase Firestore<br>Developer Tools: Git, GitHub, VS Code, Postman<br>Core Computer Science: Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Database Management<br>Systems (DBMS), Operating Systems (OS), Computer Networks (CN), System Design<br><br><br><br>CrimeSense – AI-Powered Crime Analysis & Safety Platform<br>AI/ML, Full-Stack Development<br>• Built an AI/ML-driven platform that ingests and analyzes crime data to surface intelligent, actionable safety insights for<br>users.<br>• Implemented complete frontend, backend, and database functionality to deliver an end-to-end crime-analysis<br>application.<br>• Engineered a safety-aware navigation feature that factors localized crime-risk data into route recommendations to<br>support safer travel decisions.<br><br>Open to Software Engineer, Graduate Engineer Trainee, AI/ML Intern, and 2027 graduate opportunities.<br>Always eager to learn, innovate, and connect with like-minded technology professionals.
 
-<!--
-**YuvrajHub/YuvrajHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/beeroverbabe ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/yuvraj-sharma-b271922a6/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/beeroverbaby) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/beeroverbaby) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ThatBunGuy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yuvrajsharma2701@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=YuvrajHub&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=YuvrajHub&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=YuvrajHub&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=YuvrajHub&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=YuvrajHub&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+---
+[![](https://komarev.com/ghpvc/?username=YuvrajHub&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
